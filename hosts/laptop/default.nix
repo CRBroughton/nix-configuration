@@ -57,6 +57,7 @@
     ];
   };
   modules.monitoringNode.enable = true;
+  modules.mFlasher.enable = true;
   modules.shell.enable = true;
   modules.git.enable = true;
   modules.terminal.enable = true;

@@ -38,7 +38,9 @@ in
         silent = true;
         nix-direnv.enable = true;
         stdlib = ''
-          source ${pkgs.devenv.src}/devenv/direnvrc
+          if [ -f devenv.nix ] || [ -f devenv.yaml ]; then
+            source ${pkgs.devenv.src}/devenv/direnvrc
+          fi
         '';
       };
 

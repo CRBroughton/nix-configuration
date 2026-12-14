@@ -2,6 +2,12 @@
   description = "NixOS configuration for laptop, gaming PC, and home server";
 
   inputs = {
+    # Vex modules on this config (hosts/<name>/vex.json, edited with the vex CLI)
+    vex = {
+      url = "github:CRBroughton/Vex/feat/fleet-platform";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
 
     home-manager = {

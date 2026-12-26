@@ -1,6 +1,9 @@
 {
   "modules": {
-    "gog": {},
+    "gog": {
+      "opengl": ["sid_meiers_civilization_iv_the_complete_edition"],
+      "proton": true
+    },
     "laptop": {
       "bluetoothOnBoot": true
     },

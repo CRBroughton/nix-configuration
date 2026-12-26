@@ -939,11 +939,11 @@
         "wrappers": "wrappers"
       },
       "locked": {
-        "lastModified": 1798277099,
-        "narHash": "sha256-QcRnNtxRc1yPPj+vvHqPLZFe43W0HR+aKmgzKapkO9I=",
+        "lastModified": 1798288433,
+        "narHash": "sha256-Wf+U4sE1DIWy+h14C4P8mERh21qQpUyXGfRIGQ9q1Dk=",
         "owner": "CRBroughton",
         "repo": "Vex",
-        "rev": "9fa5203db06e0cc5fede3838860ce876fd3aabce",
+        "rev": "a04ecdae8722bd42af11efb425fd26b21b9b213c",
         "type": "github"
       },
       "original": {
